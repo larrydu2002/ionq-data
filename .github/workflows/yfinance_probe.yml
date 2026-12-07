@@ -1,0 +1,95 @@
+# yfinance_probe.yml — TEST ONLY, wired into nothing.
+#
+# Lei 2026-12-08 (task 4.2): find out whether yfinance works from a GitHub
+# Actions runner for the full ticker list the daily snapshot uses, so the choice
+# "keep the pipeline on the laptop vs move it to the cloud" can be made on
+# measured data rather than on a guess.
+#
+# workflow_dispatch only: no schedule, no commit, no artifact written back into
+# this repo. It prints a table and exits non-zero only if it cannot run at all.
+name: yfinance probe (manual, test only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      session:
+        description: "US trading day to look for (YYYY-MM-DD). Blank = newest row each ticker has."
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install yfinance
+        run: |
+          python -m pip install --quiet --upgrade pip
+          python -m pip install --quiet yfinance pandas
+          python -c "import yfinance, pandas; print('yfinance', yfinance.__version__, '| pandas', pandas.__version__)"
+      - name: Probe every ticker the snapshot uses
+        env:
+          SESSION: ${{ inputs.session }}
+        run: |
+          python - <<'PY'
+          import os, warnings, datetime as dt
+          warnings.filterwarnings("ignore")
+          import pandas as pd, yfinance as yf
+
+          TARGET = os.environ.get("SESSION") or None
+          CORE = ["IONQ", "QNT", "INFQ", "RGTI", "QBTS", "QUBT", "IBM",
+                  "AAPL", "MSFT", "GOOGL", "AMZN", "META", "NVDA", "TSLA",
+                  "CRWV", "QQQ", "QQEW", "RSP", "SPY"]
+          INDEX = ["^NDX", "^GSPC", "^VIX"]
+          GLOBAL = ["^KS11", "^KQ11", "^N225", "^HSI", "3033.HK",
+                    "000001.SS", "399001.SZ", "588000.SS", "159915.SZ"]
+          FF = ["ZQZ26.CBT", "ZQF27.CBT"]          # the optional block, 2 of 8
+          GROUPS = [("core US", CORE), ("US indices", INDEX),
+                    ("global indices", GLOBAL), ("fed funds futures (optional)", FF)]
+
+          def probe(t):
+              try:
+                  df = yf.Ticker(t).history(period="1mo", interval="1d",
+                                            auto_adjust=False, timeout=30)
+                  if df is None or df.empty:
+                      return None, None, "empty response"
+                  df.index = pd.to_datetime(df.index).tz_localize(None)
+                  if TARGET:
+                      row = df[df.index == pd.Timestamp(TARGET)]
+                      if row.empty:
+                          return None, str(df.index[-1].date()), f"no {TARGET} row"
+                      return float(row["Close"].iloc[0]), TARGET, None
+                  return float(df["Close"].iloc[-1]), str(df.index[-1].date()), None
+              except Exception as e:
+                  return None, None, f"{type(e).__name__}: {e}"[:120]
+
+          print(f"runner UTC now: {dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}")
+          print(f"target session: {TARGET or '(newest available per ticker)'}\n")
+          totals = {}
+          for name, tickers in GROUPS:
+              ok = 0
+              print(f"--- {name} ---")
+              print(f'{"ticker":12} {"close":>12} {"as_of":>12}  note')
+              for t in tickers:
+                  c, d, e = probe(t)
+                  ok += c is not None
+                  print(f'{t:12} {("-" if c is None else f"{c:.4f}"):>12} '
+                        f'{(d or "-"):>12}  {e or ""}')
+              totals[name] = (ok, len(tickers))
+              print()
+          print("=== summary ===")
+          for name, (ok, n) in totals.items():
+              print(f"  {name:32} {ok}/{n}")
+          core_ok, core_n = totals["core US"]
+          idx_ok, idx_n = totals["US indices"]
+          print(f"\nrequired-for-the-snapshot coverage: core {core_ok}/{core_n}, "
+                f"US indices {idx_ok}/{idx_n}")
+          print("NOTE: this probe decides nothing. It does not write to the repo "
+                "and is not scheduled.")
+          PY
