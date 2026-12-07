@@ -14,6 +14,29 @@ each US trading day. Every field carries `value`, `as_of`, `source` and
 
 No credentials are stored here. See `.gitignore`.
 
+## Invalid snapshots — `snapshots/_invalid/`
+
+Two files were written by runs that reached **no data source at all** (this
+machine's DNS was down), and are kept here rather than deleted, as a record:
+
+| file | what actually happened |
+|---|---|
+| `market_snapshot_2026-12-05_v1.json` | the 12/05 08:40 run covering the 12/04 US session; every yfinance and FRED call failed (`DNSError`), so the file is all-`null`. The push failed too, so this one never reached a reader. |
+| `market_snapshot_2026-12-08_v1.json` | the 12/08 08:16-08:37 run covering the 12/07 US session; same all-`null` result, but the network came back before `git push`, so it **was** published and overwrote a good `latest.json`. |
+
+Both carry a date that is **not** the US trading day they claim: with no price
+data the generator used to fall back to the *run* date, which is why one is
+named for a Saturday and the other for the day it ran. They are not snapshots of
+those dates and must not be read as such.
+
+Fixed on 2026-12-08: `snapshot_date` is now taken only from the data (the newest
+price `as_of`). A run that gets no price data writes `snapshot_date: null` into a
+`market_snapshot_pending_<run date>.json` file that is **never published**, so
+`latest.json` keeps the last good snapshot. The retry window
+(`run_window.sh`, every 10 minutes until 10:00 Sydney) also refuses to publish an
+incomplete snapshot while the window is still open. See
+`state/last_run.json` for what each attempt did.
+
 ## Credit-spread history
 
 - `credit_history.csv` — daily, `date` + `BAMLH0A3HYC, BAMLH0A2HYB, BAMLH0A1HYBB,
