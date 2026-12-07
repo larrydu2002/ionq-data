@@ -1,0 +1,34 @@
+{
+  "ran_at": "2026-12-08T10:02:37+11:00",
+  "attempt": 1,
+  "next_attempt": null,
+  "window_ends": "2026-12-08T10:30:00+11:00",
+  "window_ended": false,
+  "complete": true,
+  "stages": {
+    "network": {
+      "ok": true,
+      "detail": "HEAD https://fred.stlouisfed.org ok; HEAD https://query1.finance.yahoo.com ok; "
+    },
+    "prices": {
+      "ok": true,
+      "source_used": "yfinance",
+      "detail": ""
+    },
+    "fred": {
+      "ok": true,
+      "source_used": "FRED official API",
+      "detail": ""
+    },
+    "push": {
+      "ok": true,
+      "detail": ""
+    }
+  },
+  "snapshot_date": "2026-12-07",
+  "published": true,
+  "missing_count": 0,
+  "worker_exit": 0,
+  "log": "window_2026-12-08.log",
+  "script": "run_window.sh"
+}
