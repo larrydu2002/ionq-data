@@ -65,6 +65,61 @@ Because FRED's ICE window rolls forward (~1 trading day lost per day), each run
 merges fresh observations with what is already committed here, so first-hand
 rows once captured are retained. Fresh FRED values win on overlapping dates.
 
+## 10-year Treasury — the `treasury` block and the 10Y yellow light
+
+From the snapshots of 2026-12-10 onwards.
+
+`treasury` carries the **US Treasury Daily Par Yield Curve**, read first-hand
+from Treasury's own monthly XML feed (no key; public-domain US government data,
+and `robots.txt` is `Allow: /`):
+
+```json
+"treasury": {
+  "source": "US Treasury Daily Par Yield Curve",
+  "as_of": "2026-12-09", "y5": 4.78, "y10": 4.92, "y30": 5.31,
+  "covers_snapshot_date": true, "grade": "一手", "error": null
+}
+```
+
+- `as_of` is **the date of the data**, never the run date.
+- `covers_snapshot_date` says whether the curve already includes this snapshot's
+  session.
+
+**Why it exists.** FRED's `DGS10` is the same series — measured 2026-12-01..07,
+Treasury's and FRED's 5Y/10Y/30Y agree to the last digit — but FRED publishes it
+a full business day later. Measured on 2026-12-10 by sampling every 10 minutes:
+Treasury published the session's own curve at **16:00 New York**, while FRED's
+newest observation was still the previous session's. On 2026-12-09 that mattered:
+Treasury had 10Y = **4.92**, FRED still showed **5.01**, and the yellow light's
+threshold is 5.0%.
+
+**Which value the 10Y yellow light uses** (`yellow_lights.dgs10`):
+
+1. `treasury.covers_snapshot_date == true` → Treasury's `y10`;
+2. otherwise → FRED `DGS10`, rebuilt from that field's own value and `as_of`.
+
+The **threshold and the rule are unchanged** (`10 年期美债 ≥ 5.0%`); only which
+copy of the same series supplies the number moves. Every entry records which was
+used:
+
+```json
+"value_source": "treasury" | "fred",
+"treasury_as_of": "2026-12-09", "fred_as_of": "2026-12-08"
+```
+
+When Treasury has not yet published this session, `missing_optional` gains
+`treasury_y10_not_published`. That is an **observation item**: it never blocks
+publication and never makes a snapshot "incomplete".
+
+`fields.dgs5 / dgs10 / dgs30` keep carrying FRED's values unchanged, so the FRED
+series stays visible beside Treasury's rather than being replaced.
+
+`ref.tnx` is yfinance's `^TNX`, kept **purely for reference** — it is in percent
+(5.00 = 5.00%), it is CBOE's on-the-run index rather than the par curve, it ran
+−0.6 to +1.2 bp away from Treasury over 2026-12-01..08, and on 12-02/12-03 it
+returned identical closes while Treasury moved 1 bp. It takes part in no light
+and no trigger.
+
 ## Stored state
 
 - `state/ndx_reference_peak.json` — the Nasdaq-100 **reference closing high**
