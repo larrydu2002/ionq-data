@@ -1,117 +1,118 @@
 {
-  "generated_at": "2026-12-10T09:01:31+11:00",
+  "generated_at": "2026-12-11T09:02:00+11:00",
   "script": "market_data_daily_v1.py",
   "version": "v1",
-  "snapshot_date": "2026-12-09",
+  "snapshot_date": "2026-12-10",
   "as_of_cutoff": null,
-  "latest_us_trading_day_in_data": "2026-12-09",
+  "latest_us_trading_day_in_data": "2026-12-10",
+  "snapshot_date_source": "IONQ",
   "fields": {
     "ionq_close": {
-      "value": 32.17,
-      "as_of": "2026-12-09",
+      "value": 30.02,
+      "as_of": "2026-12-10",
       "source": "yfinance IONQ",
       "grade": "一手"
     },
     "ionq_open": {
-      "value": 30.82,
-      "as_of": "2026-12-09",
+      "value": 31.25,
+      "as_of": "2026-12-10",
       "source": "yfinance IONQ",
       "grade": "一手"
     },
     "ionq_high": {
-      "value": 33.09,
-      "as_of": "2026-12-09",
+      "value": 32.76,
+      "as_of": "2026-12-10",
       "source": "yfinance IONQ",
       "grade": "一手"
     },
     "ionq_low": {
-      "value": 30.59,
-      "as_of": "2026-12-09",
+      "value": 30.0,
+      "as_of": "2026-12-10",
       "source": "yfinance IONQ",
       "grade": "一手"
     },
     "ionq_volume": {
-      "value": 31669358,
-      "as_of": "2026-12-09",
+      "value": 25424889,
+      "as_of": "2026-12-10",
       "source": "yfinance IONQ",
       "grade": "一手"
     },
     "ionq_turnover": {
-      "value": 1011846523.0,
-      "as_of": "2026-12-09",
+      "value": 786307057.0,
+      "as_of": "2026-12-10",
       "source": "yfinance IONQ",
       "grade": "一手"
     },
     "ionq_volume_ratio_50d": {
-      "value": 1.22,
-      "as_of": "2026-12-09",
+      "value": 0.97,
+      "as_of": "2026-12-10",
       "source": "yfinance IONQ",
       "grade": "一手"
     },
     "ionq_close_position": {
-      "value": 0.6319,
-      "as_of": "2026-12-09",
+      "value": 0.0072,
+      "as_of": "2026-12-10",
       "source": "yfinance IONQ",
       "grade": "一手"
     },
     "ionq_pct_change": {
-      "value": 3.61,
-      "as_of": "2026-12-09",
+      "value": -6.68,
+      "as_of": "2026-12-10",
       "source": "yfinance IONQ",
       "grade": "一手"
     },
     "ionq_distance_to_levels_pct": {
       "value": {
-        "20.5": 56.93,
-        "19.5": 64.97,
-        "20": 60.85,
-        "25": 28.68,
-        "33.1": -2.81
+        "20.5": 46.44,
+        "19.5": 53.95,
+        "20": 50.1,
+        "25": 20.08,
+        "33.1": -9.31
       },
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance IONQ",
       "grade": "一手"
     },
     "peers": {
       "QNT": {
-        "close": 54.97,
-        "pct_change": 5.79,
-        "as_of": "2026-12-09",
+        "close": 51.75,
+        "pct_change": -5.86,
+        "as_of": "2026-12-10",
         "source": "yfinance QNT",
         "grade": "一手"
       },
       "INFQ": {
-        "close": 9.07,
-        "pct_change": 2.37,
-        "as_of": "2026-12-09",
+        "close": 8.56,
+        "pct_change": -5.62,
+        "as_of": "2026-12-10",
         "source": "yfinance INFQ",
         "grade": "一手"
       },
       "RGTI": {
-        "close": 11.3,
-        "pct_change": 3.29,
-        "as_of": "2026-12-09",
+        "close": 10.66,
+        "pct_change": -5.66,
+        "as_of": "2026-12-10",
         "source": "yfinance RGTI",
         "grade": "一手"
       },
       "QBTS": {
-        "close": 9.97,
-        "pct_change": 2.57,
-        "as_of": "2026-12-09",
+        "close": 9.24,
+        "pct_change": -7.32,
+        "as_of": "2026-12-10",
         "source": "yfinance QBTS",
         "grade": "一手"
       },
       "QUBT": {
-        "close": 5.87,
-        "pct_change": 6.92,
-        "as_of": "2026-12-09",
+        "close": 5.52,
+        "pct_change": -5.96,
+        "as_of": "2026-12-10",
         "source": "yfinance QUBT",
         "grade": "一手"
       },
       "IBM": {
-        "close": 283.59,
-        "pct_change": -0.91,
-        "as_of": "2026-12-09",
+        "close": 278.38,
+        "pct_change": -1.84,
+        "as_of": "2026-12-10",
         "source": "yfinance IBM",
         "grade": "一手"
       }
@@ -121,141 +122,160 @@
       "note": "AI 融资链参照物，只记录，不触发",
       "source": "yfinance CRWV",
       "grade": "一手",
-      "as_of": "2026-12-09",
-      "close": 46.94,
-      "change_pct": 4.61,
+      "as_of": "2026-12-10",
+      "close": 43.93,
+      "change_pct": -6.41,
       "high_close": 183.58,
       "high_close_date": "2025-06-20",
-      "from_high_pct": -74.43,
-      "ma50": 59.03,
-      "ma200": 85.18,
+      "from_high_pct": -76.07,
+      "ma50": 58.17,
+      "ma200": 84.91,
       "ma200_note": null,
       "below_ma200": true,
-      "ret_5d_pct": -9.92,
-      "ret_20d_pct": -3.67,
-      "vs_ionq_20d_corr": 0.602,
+      "ret_5d_pct": -19.57,
+      "ret_20d_pct": -27.71,
+      "vs_ionq_20d_corr": 0.792,
       "vs_ionq_20d_corr_note": null,
       "listed_since": "2025-03-28",
-      "trading_days": 428,
+      "trading_days": 429,
+      "error": null
+    },
+    "orcl": {
+      "in_force": false,
+      "note": "AI 融资链参照物（甲骨文），只记录，不触发",
+      "source": "yfinance ORCL",
+      "grade": "一手",
+      "as_of": "2026-12-10",
+      "close": 96.76,
+      "change_pct": -2.61,
+      "high_close": 328.33,
+      "high_close_date": "2025-09-10",
+      "from_high_pct": -70.53,
+      "ma50": 122.16,
+      "ma200": 149.96,
+      "below_ma200": true,
+      "ret_5d_pct": -10.15,
+      "ret_20d_pct": -24.63,
+      "trading_days": 10267,
       "error": null
     },
     "ndx_close": {
-      "value": 26852.44,
-      "as_of": "2026-12-09",
+      "value": 25980.12,
+      "as_of": "2026-12-10",
       "source": "yfinance ^NDX",
       "grade": "一手"
     },
     "ndx_ma200": {
-      "value": 28188.33,
-      "as_of": "2026-12-09",
+      "value": 28191.58,
+      "as_of": "2026-12-10",
       "source": "yfinance ^NDX",
       "grade": "一手"
     },
     "ndx_below_ma200": {
       "value": true,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance ^NDX",
       "grade": "一手"
     },
     "spx_close": {
-      "value": 7258.07,
-      "as_of": "2026-12-09",
+      "value": 7046.57,
+      "as_of": "2026-12-10",
       "source": "yfinance ^GSPC",
       "grade": "一手"
     },
     "spx_ma200": {
-      "value": 7372.76,
-      "as_of": "2026-12-09",
+      "value": 7373.26,
+      "as_of": "2026-12-10",
       "source": "yfinance ^GSPC",
       "grade": "一手"
     },
     "spx_below_ma200": {
       "value": true,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance ^GSPC",
       "grade": "一手"
     },
     "vix_close": {
-      "value": 20.73,
-      "as_of": "2026-12-09",
+      "value": 26.23,
+      "as_of": "2026-12-10",
       "source": "yfinance ^VIX",
       "grade": "一手"
     },
     "vix_consecutive_ge30": {
       "value": 0,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance ^VIX",
       "grade": "一手"
     },
     "mag7_broad_decline": {
       "value": false,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance AAPL MSFT GOOGL AMZN META NVDA TSLA",
       "grade": "一手"
     },
     "hy_oas": {
-      "value": 3.6,
-      "as_of": "2026-12-08",
+      "value": 3.65,
+      "as_of": "2026-12-09",
       "source": "FRED BAMLH0A0HYM2",
       "grade": "一手"
     },
     "ccc_oas": {
-      "value": 13.59,
-      "as_of": "2026-12-08",
+      "value": 13.69,
+      "as_of": "2026-12-09",
       "source": "FRED BAMLH0A3HYC",
       "grade": "一手"
     },
     "dgs10": {
-      "value": 5.01,
-      "as_of": "2026-12-08",
+      "value": 4.92,
+      "as_of": "2026-12-09",
       "source": "FRED DGS10",
       "grade": "一手"
     },
     "dgs5": {
-      "value": 4.85,
-      "as_of": "2026-12-08",
+      "value": 4.78,
+      "as_of": "2026-12-09",
       "source": "FRED DGS5",
       "grade": "一手"
     },
     "dgs30": {
-      "value": 5.38,
-      "as_of": "2026-12-08",
+      "value": 5.31,
+      "as_of": "2026-12-09",
       "source": "FRED DGS30",
       "grade": "一手"
     },
     "labor": {
       "icsa": {
-        "value": 181000,
-        "as_of": "2026-11-28",
-        "value_prev": 191000,
-        "value_prev_as_of": "2026-11-21",
-        "value_1y_ago": 216000,
-        "value_1y_ago_as_of": "2025-11-29",
+        "value": 193000,
+        "as_of": "2026-12-05",
+        "value_prev": 181000,
+        "value_prev_as_of": "2026-11-28",
+        "value_1y_ago": 235000,
+        "value_1y_ago_as_of": "2025-12-06",
         "value_1y_ago_note": null,
         "source": "FRED ICSA",
         "grade": "一手",
         "error": null
       },
       "ic4wsa": {
-        "value": 194000,
-        "as_of": "2026-11-28",
-        "value_4w_ago": 195250,
-        "value_4w_ago_as_of": "2026-10-31",
-        "low_52w": 194000,
+        "value": 191750,
+        "as_of": "2026-12-05",
+        "value_4w_ago": 195750,
+        "value_4w_ago_as_of": "2026-11-07",
+        "low_52w": 191750,
         "low_52w_note": null,
         "source": "FRED IC4WSA",
         "grade": "一手",
         "error": null
       },
       "ccsa": {
-        "value": 1730000,
-        "as_of": "2026-11-21",
-        "value_prev": 1686000,
-        "value_prev_as_of": "2026-11-14",
-        "value_1y_ago": 1932000,
-        "value_1y_ago_as_of": "2025-11-22",
+        "value": 1661000,
+        "as_of": "2026-11-28",
+        "value_prev": 1712000,
+        "value_prev_as_of": "2026-11-21",
+        "value_1y_ago": 1894000,
+        "value_1y_ago_as_of": "2025-11-29",
         "value_1y_ago_note": null,
-        "yoy_pct": -10.5,
+        "yoy_pct": -12.3,
         "source": "FRED CCSA",
         "grade": "一手",
         "error": null
@@ -291,56 +311,56 @@
       "ZQZ26.CBT": {
         "close": 95.935,
         "implied_rate_pct": 4.065,
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "source": "yfinance ZQZ26.CBT",
         "grade": "一手"
       },
       "ZQF27.CBT": {
         "close": 95.835,
         "implied_rate_pct": 4.165,
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "source": "yfinance ZQF27.CBT",
         "grade": "一手"
       },
       "ZQH27.CBT": {
-        "close": 95.585,
-        "implied_rate_pct": 4.415,
-        "as_of": "2026-12-09",
+        "close": 95.605,
+        "implied_rate_pct": 4.395,
+        "as_of": "2026-12-10",
         "source": "yfinance ZQH27.CBT",
         "grade": "一手"
       },
       "ZQJ27.CBT": {
-        "close": 95.485,
-        "implied_rate_pct": 4.515,
-        "as_of": "2026-12-09",
+        "close": 95.515,
+        "implied_rate_pct": 4.485,
+        "as_of": "2026-12-10",
         "source": "yfinance ZQJ27.CBT",
         "grade": "一手"
       },
       "ZQM27.CBT": {
-        "close": 95.33,
-        "implied_rate_pct": 4.67,
-        "as_of": "2026-12-09",
+        "close": 95.37,
+        "implied_rate_pct": 4.63,
+        "as_of": "2026-12-10",
         "source": "yfinance ZQM27.CBT",
         "grade": "一手"
       },
       "ZQN27.CBT": {
-        "close": 95.3,
-        "implied_rate_pct": 4.7,
-        "as_of": "2026-12-09",
+        "close": 95.335,
+        "implied_rate_pct": 4.665,
+        "as_of": "2026-12-10",
         "source": "yfinance ZQN27.CBT",
         "grade": "一手"
       },
       "ZQU27.CBT": {
-        "close": 95.275,
-        "implied_rate_pct": 4.725,
-        "as_of": "2026-12-09",
+        "close": 95.315,
+        "implied_rate_pct": 4.685,
+        "as_of": "2026-12-10",
         "source": "yfinance ZQU27.CBT",
         "grade": "一手"
       },
       "ZQX27.CBT": {
-        "close": 95.305,
-        "implied_rate_pct": 4.695,
-        "as_of": "2026-12-09",
+        "close": 95.345,
+        "implied_rate_pct": 4.655,
+        "as_of": "2026-12-10",
         "source": "yfinance ZQX27.CBT",
         "grade": "一手"
       }
@@ -350,29 +370,29 @@
       "spec_reference_peak_close": 31224.47,
       "peak_close": 31224.47,
       "peak_close_date": "2026-10-06",
-      "latest_close": 26852.44,
-      "as_of": "2026-12-09",
-      "calendar_days_since_peak": 64,
-      "trading_days_since_peak": 45,
-      "drawdown_pct": -14.0,
+      "latest_close": 25980.12,
+      "as_of": "2026-12-10",
+      "calendar_days_since_peak": 65,
+      "trading_days_since_peak": 46,
+      "drawdown_pct": -16.8,
       "below_ma200": true,
       "source": "yfinance ^NDX",
       "grade": "一手"
     },
     "ndx_breadth_ma50": {
-      "value": 48.5,
-      "above_count": 49,
+      "value": 30.7,
+      "above_count": 31,
       "valid_count": 101,
       "constituents_requested": 101,
       "missing_tickers": {},
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "ma_days": 50,
       "source": "yfinance (constituent closes, auto_adjust=False)",
       "grade": "一手",
       "constituent_list": {
         "source_file": "ndx_constituents_2026-12-08.csv",
         "list_date": "2026-12-08",
-        "age_days": 2,
+        "age_days": 3,
         "refreshed": false,
         "records": 101
       }
@@ -381,19 +401,19 @@
       "pair": "RSP/SPY",
       "source": "yfinance RSP, SPY",
       "grade": "一手",
-      "value": 0.301152,
-      "as_of": "2026-12-09",
-      "rsp_close": 218.26,
-      "spy_close": 724.75,
-      "change_vs_2026-09-30_pct": 10.41,
+      "value": 0.301706,
+      "as_of": "2026-12-10",
+      "rsp_close": 212.25,
+      "spy_close": 703.5,
+      "change_vs_2026-09-30_pct": 10.61,
       "change_vs_2026-09-30_base_date": "2026-09-30",
-      "change_vs_2026-10-06_pct": 10.5,
+      "change_vs_2026-10-06_pct": 10.7,
       "change_vs_2026-10-06_base_date": "2026-10-06",
-      "change_20d_pct": 2.25,
-      "rsp_drawdown_from_52w_high_pct": -2.27,
+      "change_20d_pct": 2.96,
+      "rsp_drawdown_from_52w_high_pct": -4.96,
       "rsp_52w_high": 223.33,
       "rsp_52w_high_date": "2026-11-04",
-      "spy_drawdown_from_52w_high_pct": -6.97,
+      "spy_drawdown_from_52w_high_pct": -9.7,
       "spy_52w_high": 779.09,
       "spy_52w_high_date": "2026-10-06"
     },
@@ -401,71 +421,71 @@
       "pair": "QQEW/QQQ",
       "source": "yfinance QQEW, QQQ",
       "grade": "一手",
-      "value": 0.223149,
-      "as_of": "2026-12-09",
-      "qqew_close": 145.87,
-      "qqq_close": 653.69,
-      "change_vs_2026-09-30_pct": 1.44,
+      "value": 0.222147,
+      "as_of": "2026-12-10",
+      "qqew_close": 140.53,
+      "qqq_close": 632.6,
+      "change_vs_2026-09-30_pct": 0.99,
       "change_vs_2026-09-30_base_date": "2026-09-30",
-      "change_vs_2026-10-06_pct": 2.28,
+      "change_vs_2026-10-06_pct": 1.82,
       "change_vs_2026-10-06_base_date": "2026-10-06",
-      "change_20d_pct": 2.46,
-      "qqew_drawdown_from_52w_high_pct": -12.67,
+      "change_20d_pct": 1.51,
+      "qqew_drawdown_from_52w_high_pct": -15.87,
       "qqew_52w_high": 167.03,
       "qqew_52w_high_date": "2026-08-13",
-      "qqq_drawdown_from_52w_high_pct": -13.95,
+      "qqq_drawdown_from_52w_high_pct": -16.73,
       "qqq_52w_high": 759.66,
       "qqq_52w_high_date": "2026-10-06"
     },
     "finra_margin": {
-      "latest_month": "2026-10",
-      "debit_mn": 1448360,
-      "mom_pct": -2.14,
-      "mom_base_month": "2026-09",
-      "yoy_pct": 22.36,
-      "yoy_base_month": "2025-10",
+      "latest_month": "2026-11",
+      "debit_mn": 1360714,
+      "mom_pct": -6.05,
+      "mom_base_month": "2026-10",
+      "yoy_pct": 12.06,
+      "yoy_base_month": "2025-11",
       "yoy_error": null,
       "peak_month": "2026-06",
       "peak_debit_mn": 1502072,
-      "from_peak_pct": -3.58,
-      "free_credit_cash_mn": 210290,
-      "free_credit_margin_mn": 212890,
-      "net_credit_mn": -1025180,
+      "from_peak_pct": -9.41,
+      "free_credit_cash_mn": 214410,
+      "free_credit_margin_mn": 212700,
+      "net_credit_mn": -933604,
       "net_credit_rule": "free_credit_cash_mn + free_credit_margin_mn − debit_mn；负数表示净杠杆。任一分项缺失即为 null，不补值。",
       "net_credit_error": null,
-      "net_credit_mom_mn": 20965,
-      "net_credit_mom_base_month": "2026-09",
-      "net_credit_yoy_mn": -234825,
-      "net_credit_yoy_base_month": "2025-10",
+      "net_credit_mom_mn": 91576,
+      "net_credit_mom_base_month": "2026-10",
+      "net_credit_yoy_mn": -115832,
+      "net_credit_yoy_base_month": "2025-11",
       "net_credit_min_mn": -1061219,
       "net_credit_min_month": "2026-06",
-      "net_credit_months_in_history": 201,
+      "net_credit_months_in_history": 202,
       "net_credit_history_first_month": "2010-02",
       "net_credit_change_note": "环比/同比给的是绝对变化（$mn），不给百分比：净信用余额是有符号量（当前为负），基数接近零或变号时百分比没有意义。脚本口径，待 Lei 确认。",
       "flag_mom_drop_gt_10": false,
       "flag_yoy_negative": false,
-      "new_month_since_last_snapshot": false,
+      "new_month_since_last_snapshot": true,
       "previous_latest_month": "2026-10",
-      "months_in_history": 358,
+      "months_in_history": 359,
       "history_first_month": "1997-01",
       "source_url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
-      "fetched_at": "2026-12-10T09:01:30+11:00",
+      "fetched_at": "2026-12-11T09:01:57+11:00",
       "source": "FINRA margin-statistics.xlsx (linked on the page)",
       "source_file_url": "https://www.finra.org/sites/default/files/2021-03/margin-statistics.xlsx",
-      "rows": 358,
+      "rows": 359,
       "in_force": false,
       "note": "观察项 F，只记录，不触发",
       "error": null
     },
     "qqq_drawdown_pct_crosscheck": {
-      "value": -13.95,
-      "as_of": "2026-12-09",
+      "value": -16.73,
+      "as_of": "2026-12-10",
       "source": "yfinance QQQ",
       "grade": "一手"
     },
     "ndx_vs_qqq_drawdown_diff_pp": {
-      "value": 0.05,
-      "as_of": "2026-12-09",
+      "value": 0.07,
+      "as_of": "2026-12-10",
       "source": "yfinance ^NDX vs QQQ",
       "grade": "一手"
     }
@@ -473,10 +493,10 @@
   "red_lights": {
     "1_hy_oas": {
       "lit": false,
-      "value": 3.6,
-      "as_of": "2026-12-08",
+      "value": 3.65,
+      "as_of": "2026-12-09",
       "threshold": 4.0,
-      "value_5_obs_ago": 3.51,
+      "value_5_obs_ago": 3.48,
       "widening": true,
       "source": "FRED BAMLH0A0HYM2",
       "grade": "一手",
@@ -485,19 +505,19 @@
     "2_vix": {
       "lit": false,
       "consecutive_closes_ge_30": 0,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "threshold_days": 3,
       "source": "yfinance ^VIX",
       "grade": "一手",
       "rule": "VIX 连续收盘 ≥ 30 达 3 天"
     },
     "3_ndx": {
-      "lit": false,
-      "close": 26852.44,
-      "as_of": "2026-12-09",
+      "lit": true,
+      "close": 25980.12,
+      "as_of": "2026-12-10",
       "threshold": 26540.8,
       "threshold_basis": "31224.47 × 0.85 (10/6 收盘高点算得)",
-      "ma200": 28188.33,
+      "ma200": 28191.58,
       "below_ma200": true,
       "source": "yfinance ^NDX",
       "grade": "一手",
@@ -515,79 +535,145 @@
   "yellow_lights": {
     "hy_oas": {
       "lit": true,
-      "value": 3.6,
-      "as_of": "2026-12-08",
+      "value": 3.65,
+      "as_of": "2026-12-09",
       "threshold": 3.5,
       "source": "FRED BAMLH0A0HYM2",
       "grade": "一手",
       "rule": "高收益债利差 ≥ 3.5%"
     },
     "vix": {
-      "lit": false,
-      "value": 20.73,
-      "as_of": "2026-12-09",
+      "lit": true,
+      "value": 26.23,
+      "as_of": "2026-12-10",
       "threshold": 25.0,
       "source": "yfinance ^VIX",
       "grade": "一手",
       "rule": "VIX 收盘 ≥ 25"
     },
     "dgs10": {
-      "lit": true,
-      "value": 5.01,
-      "as_of": "2026-12-08",
+      "lit": false,
+      "value": 4.93,
+      "as_of": "2026-12-10",
       "threshold": 5.0,
-      "source": "FRED DGS10",
+      "source": "US Treasury Daily Par Yield Curve",
       "grade": "一手",
-      "rule": "10 年期美债 ≥ 5.0%"
+      "rule": "10 年期美债 ≥ 5.0%",
+      "value_source": "treasury",
+      "treasury_as_of": "2026-12-10",
+      "fred_as_of": "2026-12-09",
+      "note": "财政部曲线已覆盖本快照日期，优先于 FRED（同一序列，仅发布更早）"
     },
     "ccc_oas": {
       "lit": true,
-      "value": 13.59,
-      "as_of": "2026-12-08",
+      "value": 13.69,
+      "as_of": "2026-12-09",
       "threshold": 12.0,
       "source": "FRED BAMLH0A3HYC",
       "grade": "一手",
       "rule": "CCC 利差 ≥ 12%"
     }
   },
+  "treasury": {
+    "source": "US Treasury Daily Par Yield Curve",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=YYYYMM",
+    "as_of": "2026-12-10",
+    "y5": 4.78,
+    "y10": 4.93,
+    "y30": 5.3,
+    "grade": "一手",
+    "error": null,
+    "covers_snapshot_date": true
+  },
+  "ashare": {
+    "source": "yfinance (prices in ashare_history.csv; this block is derived only)",
+    "as_of": "2026-12-10",
+    "aligned_with_snapshot_date": true,
+    "alignment_note": null,
+    "index_pct_change": {
+      "000688": {
+        "name": "科创50",
+        "pct_change": null,
+        "note": "用 ashare_history.csv 的前收计算；首日为 null"
+      },
+      "399006": {
+        "name": "创业板指",
+        "pct_change": null,
+        "note": "参照项，不进 all_true"
+      }
+    },
+    "ratios": {
+      "gd_over_hwj": {
+        "value": 0.3738,
+        "consecutive_up_days": 3,
+        "note": "国盾量子 ÷ 寒武纪，A 股同一交易日收盘"
+      },
+      "ionq_over_nvda": {
+        "value": 0.2391,
+        "consecutive_up_days": 0,
+        "note": "IONQ ÷ NVDA，美股同一交易日收盘"
+      },
+      "both_up_3d": false
+    },
+    "decoupling_flag": {
+      "gd_up": false,
+      "star50_down": null,
+      "ionq_beats_ndx": false,
+      "all_true": null,
+      "ref_cyb_down": null,
+      "rule": "国盾涨 + 科创50 跌 + IonQ 跑赢纳指100；任一缺失则 all_true 为 null。创业板指只作参照，不进 all_true。"
+    },
+    "grade": "一手"
+  },
+  "ref": {
+    "tnx": {
+      "value": 4.93,
+      "as_of": "2026-12-10",
+      "source": "yfinance ^TNX",
+      "grade": "一手",
+      "unit": "percent (5.00 = 5.00%), CBOE on-the-run 10Y index",
+      "note": "参照项，不参与任何红黄灯或触发判定。与财政部面值曲线构造不同：2026-12-01..08 实测差 -0.6 ~ +1.2 bp，且 12-02/12-03 两天返回相同收盘而财政部有 1bp 变动，疑似陈旧值。",
+      "error": null
+    }
+  },
   "credit_ladder": {
     "ccc_oas": {
       "label": "CCC 级利差",
       "series_id": "BAMLH0A3HYC",
-      "value": 13.59,
-      "as_of": "2026-12-08",
-      "value_5_obs_ago": 13.53,
-      "change_bp": 6.0,
+      "value": 13.69,
+      "as_of": "2026-12-09",
+      "value_5_obs_ago": 13.46,
+      "change_bp": 23.0,
       "source": "FRED BAMLH0A3HYC",
       "grade": "一手"
     },
     "b_oas": {
       "label": "B 级利差",
       "series_id": "BAMLH0A2HYB",
-      "value": 3.97,
-      "as_of": "2026-12-08",
-      "value_5_obs_ago": 3.86,
-      "change_bp": 11.0,
+      "value": 4.04,
+      "as_of": "2026-12-09",
+      "value_5_obs_ago": 3.81,
+      "change_bp": 23.0,
       "source": "FRED BAMLH0A2HYB",
       "grade": "一手"
     },
     "bb_oas": {
       "label": "BB 级利差",
       "series_id": "BAMLH0A1HYBB",
-      "value": 2.14,
-      "as_of": "2026-12-08",
-      "value_5_obs_ago": 2.06,
-      "change_bp": 8.0,
+      "value": 2.17,
+      "as_of": "2026-12-09",
+      "value_5_obs_ago": 2.04,
+      "change_bp": 13.0,
       "source": "FRED BAMLH0A1HYBB",
       "grade": "一手"
     },
     "hy_oas": {
       "label": "高收益债利差(总)",
       "series_id": "BAMLH0A0HYM2",
-      "value": 3.6,
-      "as_of": "2026-12-08",
-      "value_5_obs_ago": 3.51,
-      "change_bp": 9.0,
+      "value": 3.65,
+      "as_of": "2026-12-09",
+      "value_5_obs_ago": 3.48,
+      "change_bp": 17.0,
       "source": "FRED BAMLH0A0HYM2",
       "grade": "一手"
     },
@@ -595,9 +681,9 @@
       "label": "BBB 级利差",
       "series_id": "BAMLC0A4CBBB",
       "value": 1.2,
-      "as_of": "2026-12-08",
-      "value_5_obs_ago": 1.2,
-      "change_bp": 0.0,
+      "as_of": "2026-12-09",
+      "value_5_obs_ago": 1.18,
+      "change_bp": 2.0,
       "source": "FRED BAMLC0A4CBBB",
       "grade": "一手"
     },
@@ -605,9 +691,9 @@
       "label": "投资级(IG)利差",
       "series_id": "BAMLC0A0CM",
       "value": 0.95,
-      "as_of": "2026-12-08",
-      "value_5_obs_ago": 0.95,
-      "change_bp": 0.0,
+      "as_of": "2026-12-09",
+      "value_5_obs_ago": 0.94,
+      "change_bp": 1.0,
       "source": "FRED BAMLC0A0CM",
       "grade": "一手"
     }
@@ -615,78 +701,78 @@
   "mag7": [
     {
       "ticker": "AAPL",
-      "close": 352.27,
+      "close": 341.43,
       "high_52w_close": 358.54,
-      "drawdown_pct": -1.75,
-      "ma200": 308.29,
+      "drawdown_pct": -4.77,
+      "ma200": 308.63,
       "below_ma200": false,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance AAPL",
       "grade": "一手"
     },
     {
       "ticker": "MSFT",
-      "close": 457.89,
+      "close": 441.6,
       "high_52w_close": 555.8,
-      "drawdown_pct": -17.62,
-      "ma200": 448.23,
-      "below_ma200": false,
-      "as_of": "2026-12-09",
+      "drawdown_pct": -20.55,
+      "ma200": 448.44,
+      "below_ma200": true,
+      "as_of": "2026-12-10",
       "source": "yfinance MSFT",
       "grade": "一手"
     },
     {
       "ticker": "GOOGL",
-      "close": 282.54,
+      "close": 271.98,
       "high_52w_close": 402.62,
-      "drawdown_pct": -29.82,
-      "ma200": 335.43,
+      "drawdown_pct": -32.45,
+      "ma200": 335.22,
       "below_ma200": true,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance GOOGL",
       "grade": "一手"
     },
     {
       "ticker": "AMZN",
-      "close": 257.55,
+      "close": 249.89,
       "high_52w_close": 284.02,
-      "drawdown_pct": -9.32,
-      "ma200": 248.21,
+      "drawdown_pct": -12.02,
+      "ma200": 248.41,
       "below_ma200": false,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance AMZN",
       "grade": "一手"
     },
     {
       "ticker": "META",
-      "close": 651.17,
+      "close": 649.34,
       "high_52w_close": 777.59,
-      "drawdown_pct": -16.26,
-      "ma200": 627.3,
+      "drawdown_pct": -16.49,
+      "ma200": 627.28,
       "below_ma200": false,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance META",
       "grade": "一手"
     },
     {
       "ticker": "NVDA",
-      "close": 132.82,
+      "close": 125.57,
       "high_52w_close": 239.24,
-      "drawdown_pct": -44.48,
-      "ma200": 200.87,
+      "drawdown_pct": -47.51,
+      "ma200": 200.52,
       "below_ma200": true,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance NVDA",
       "grade": "一手"
     },
     {
       "ticker": "TSLA",
-      "close": 349.02,
+      "close": 347.87,
       "high_52w_close": 489.88,
-      "drawdown_pct": -28.75,
-      "ma200": 380.46,
+      "drawdown_pct": -28.99,
+      "ma200": 380.11,
       "below_ma200": true,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance TSLA",
       "grade": "一手"
     }
@@ -698,18 +784,19 @@
       "label": "韩国 KOSPI",
       "is_proxy": false,
       "proxy_for": null,
-      "close": 5328.41,
-      "pct_change": 2.0,
+      "close": 5260.88,
+      "pct_change": -1.27,
+      "spot_only": false,
       "high_52w_close": 9114.55,
       "high_52w_close_date": "2026-06-22",
-      "drawdown_pct": -41.54,
-      "ma200": 6518.35,
+      "drawdown_pct": -42.28,
+      "ma200": 6517.05,
       "below_ma200": true,
       "window_rows": 260,
-      "window_first_date": "2025-11-17",
+      "window_first_date": "2025-11-18",
       "high_at_window_edge": false,
       "kind": "index_intl",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "yfinance ^KS11",
       "grade": "一手"
     },
@@ -719,18 +806,19 @@
       "label": "韩国 KOSDAQ",
       "is_proxy": false,
       "proxy_for": null,
-      "close": 729.53,
-      "pct_change": 3.15,
+      "close": 724.63,
+      "pct_change": -0.67,
+      "spot_only": false,
       "high_52w_close": 1226.18,
       "high_52w_close_date": "2026-04-27",
-      "drawdown_pct": -40.5,
-      "ma200": 926.2,
+      "drawdown_pct": -40.9,
+      "ma200": 924.2,
       "below_ma200": true,
       "window_rows": 260,
-      "window_first_date": "2025-11-17",
+      "window_first_date": "2025-11-18",
       "high_at_window_edge": false,
       "kind": "index_intl",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "yfinance ^KQ11",
       "grade": "一手"
     },
@@ -740,18 +828,19 @@
       "label": "日经 225",
       "is_proxy": false,
       "proxy_for": null,
-      "close": 60012.33,
-      "pct_change": 0.65,
+      "close": 59354.99,
+      "pct_change": -1.1,
+      "spot_only": false,
       "high_52w_close": 72366.34,
       "high_52w_close_date": "2026-06-25",
-      "drawdown_pct": -17.07,
-      "ma200": 62549.82,
+      "drawdown_pct": -17.98,
+      "ma200": 62558.4,
       "below_ma200": true,
       "window_rows": 260,
-      "window_first_date": "2025-11-12",
+      "window_first_date": "2025-11-13",
       "high_at_window_edge": false,
       "kind": "index_intl",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "yfinance ^N225",
       "grade": "一手"
     },
@@ -761,18 +850,19 @@
       "label": "恒生指数",
       "is_proxy": false,
       "proxy_for": null,
-      "close": 22552.78,
-      "pct_change": 0.9,
+      "close": 22443.29,
+      "pct_change": -0.49,
+      "spot_only": false,
       "high_52w_close": 27968.09,
       "high_52w_close_date": "2026-01-29",
-      "drawdown_pct": -19.36,
-      "ma200": 24850.61,
+      "drawdown_pct": -19.75,
+      "ma200": 24829.3,
       "below_ma200": true,
       "window_rows": 260,
-      "window_first_date": "2025-11-19",
+      "window_first_date": "2025-11-20",
       "high_at_window_edge": false,
       "kind": "index_intl",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "yfinance ^HSI",
       "grade": "一手"
     },
@@ -782,18 +872,19 @@
       "label": "恒生科技(ETF 代理)",
       "is_proxy": true,
       "proxy_for": "恒生科技指数 HSTECH",
-      "close": 3.48,
-      "pct_change": 1.34,
+      "close": 3.45,
+      "pct_change": -0.92,
+      "spot_only": false,
       "high_52w_close": 5.77,
       "high_52w_close_date": "2026-01-14",
-      "drawdown_pct": -39.72,
-      "ma200": 4.46,
+      "drawdown_pct": -40.28,
+      "ma200": 4.45,
       "below_ma200": true,
       "window_rows": 260,
-      "window_first_date": "2025-11-19",
+      "window_first_date": "2025-11-20",
       "high_at_window_edge": false,
       "kind": "index_intl",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "yfinance 3033.HK",
       "grade": "一手"
     },
@@ -803,18 +894,19 @@
       "label": "上证指数",
       "is_proxy": false,
       "proxy_for": null,
-      "close": 3639.59,
-      "pct_change": 1.08,
+      "close": 3635.07,
+      "pct_change": -0.12,
+      "spot_only": false,
       "high_52w_close": 4242.57,
       "high_52w_close_date": "2026-05-13",
-      "drawdown_pct": -14.21,
-      "ma200": 3928.68,
+      "drawdown_pct": -14.32,
+      "ma200": 3926.24,
       "below_ma200": true,
       "window_rows": 260,
-      "window_first_date": "2025-11-13",
+      "window_first_date": "2025-11-14",
       "high_at_window_edge": false,
       "kind": "index_intl",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "yfinance 000001.SS",
       "grade": "一手"
     },
@@ -824,18 +916,19 @@
       "label": "深证成指",
       "is_proxy": false,
       "proxy_for": null,
-      "close": 10768.18,
-      "pct_change": 1.59,
+      "close": 10667.45,
+      "pct_change": -0.94,
+      "spot_only": false,
       "high_52w_close": 16372.5,
       "high_52w_close_date": "2026-06-22",
-      "drawdown_pct": -34.23,
-      "ma200": 13787.94,
+      "drawdown_pct": -34.85,
+      "ma200": 13770.23,
       "below_ma200": true,
       "window_rows": 260,
-      "window_first_date": "2025-11-13",
+      "window_first_date": "2025-11-14",
       "high_at_window_edge": false,
       "kind": "index_intl",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "yfinance 399001.SZ",
       "grade": "一手"
     },
@@ -845,18 +938,19 @@
       "label": "科创50(ETF 代理)",
       "is_proxy": true,
       "proxy_for": "科创 50 指数 000688",
-      "close": 1.45,
-      "pct_change": 3.35,
+      "close": 1.46,
+      "pct_change": 1.04,
+      "spot_only": false,
       "high_52w_close": 2.34,
       "high_52w_close_date": "2026-06-30",
-      "drawdown_pct": -38.23,
+      "drawdown_pct": -37.59,
       "ma200": 1.65,
       "below_ma200": true,
       "window_rows": 260,
-      "window_first_date": "2025-11-13",
+      "window_first_date": "2025-11-14",
       "high_at_window_edge": false,
       "kind": "index_intl",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "yfinance 588000.SS",
       "grade": "一手"
     },
@@ -866,19 +960,42 @@
       "label": "创业板指(ETF 代理)",
       "is_proxy": true,
       "proxy_for": "创业板指 399006",
-      "close": 2.35,
-      "pct_change": 1.29,
+      "close": 2.32,
+      "pct_change": -1.28,
+      "spot_only": false,
       "high_52w_close": 4.39,
       "high_52w_close_date": "2026-06-25",
-      "drawdown_pct": -46.53,
+      "drawdown_pct": -47.21,
       "ma200": 3.37,
       "below_ma200": true,
       "window_rows": 260,
-      "window_first_date": "2025-11-13",
+      "window_first_date": "2025-11-14",
       "high_at_window_edge": false,
       "kind": "index_intl",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "yfinance 159915.SZ",
+      "grade": "一手"
+    },
+    {
+      "key": "star50",
+      "ticker": "000688.SS",
+      "label": "科创50(指数)",
+      "is_proxy": false,
+      "proxy_for": null,
+      "close": 1387.14,
+      "pct_change": null,
+      "spot_only": true,
+      "high_52w_close": 1387.14,
+      "high_52w_close_date": "2026-12-10",
+      "drawdown_pct": 0.0,
+      "ma200": null,
+      "below_ma200": null,
+      "window_rows": 1,
+      "window_first_date": "2026-12-10",
+      "high_at_window_edge": true,
+      "kind": "index_intl",
+      "as_of": "2026-12-10",
+      "source": "yfinance 000688.SS",
       "grade": "一手"
     },
     {
@@ -887,18 +1004,19 @@
       "label": "国盾量子",
       "is_proxy": false,
       "proxy_for": null,
-      "close": 385.91,
-      "pct_change": 5.01,
+      "close": 381.09,
+      "pct_change": -1.25,
+      "spot_only": false,
       "high_52w_close": 753.54,
       "high_52w_close_date": "2026-02-13",
-      "drawdown_pct": -48.79,
-      "ma200": 459.95,
+      "drawdown_pct": -49.43,
+      "ma200": 458.34,
       "below_ma200": true,
       "window_rows": 260,
-      "window_first_date": "2025-11-14",
+      "window_first_date": "2025-11-17",
       "high_at_window_edge": false,
       "kind": "stock_intl",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance 688027.SS",
       "grade": "一手"
     },
@@ -908,26 +1026,27 @@
       "label": "寒武纪",
       "is_proxy": false,
       "proxy_for": null,
-      "close": 1033.99,
-      "pct_change": 3.03,
+      "close": 1019.39,
+      "pct_change": -1.41,
+      "spot_only": false,
       "high_52w_close": 1595.55,
       "high_52w_close_date": "2026-06-30",
-      "drawdown_pct": -35.2,
-      "ma200": 1047.18,
+      "drawdown_pct": -36.11,
+      "ma200": 1048.58,
       "below_ma200": true,
       "window_rows": 260,
-      "window_first_date": "2025-11-14",
+      "window_first_date": "2025-11-17",
       "high_at_window_edge": false,
       "kind": "stock_intl",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "yfinance 688256.SS",
       "grade": "一手"
     }
   ],
   "triggers": {
     "batch_1": {
-      "last_trading_day": "2026-12-09",
-      "low": 30.59,
+      "last_trading_day": "2026-12-10",
+      "low": 30.0,
       "touched_20_5": false,
       "touched_19_5": false,
       "triggered": false,
@@ -939,8 +1058,10 @@
     "batch_2": {
       "triggered": false,
       "gate_light_1_or_2": false,
-      "red_lights_lit": 0,
-      "lit": [],
+      "red_lights_lit": 1,
+      "lit": [
+        "3_ndx"
+      ],
       "unknown": [
         "4_oracle_cds"
       ],
@@ -948,9 +1069,9 @@
     },
     "reversal_protection": {
       "triggered": false,
-      "close": 32.17,
-      "volume_ratio": 1.22,
-      "as_of": "2026-12-09",
+      "close": 30.02,
+      "volume_ratio": 0.97,
+      "as_of": "2026-12-10",
       "rule": "收盘 ≥ 33.1 且量比 ≥ 1.5",
       "source": "yfinance IONQ",
       "grade": "一手"
@@ -962,8 +1083,8 @@
         "triggered": false,
         "max_in_window": 3.77,
         "max_date": "2026-11-25",
-        "latest": 3.6,
-        "latest_date": "2026-12-08",
+        "latest": 3.65,
+        "latest_date": "2026-12-09",
         "spike_min": 4.5,
         "retreat_pp": 0.5,
         "rule": "窗口内 HY OAS 曾 ≥ 4.5% 且已回落 ≥ 0.5pp（脚本口径）",
@@ -983,10 +1104,10 @@
       },
       "7_ionq_capitulation": {
         "triggered": false,
-        "volume_ratio": 1.22,
-        "close_position": 0.6319,
-        "pct_change": 3.61,
-        "as_of": "2026-12-09",
+        "volume_ratio": 0.97,
+        "close_position": 0.0072,
+        "pct_change": -6.68,
+        "as_of": "2026-12-10",
         "rule": "量比 ≥ 2.0 且收盘位置 ≥ 0.5（放量后收在当日区间上半部 / 脚本口径）",
         "source": "yfinance IONQ",
         "grade": "一手"
@@ -998,16 +1119,16 @@
         "armed_low": null,
         "recovered_date": null,
         "recovered_value": null,
-        "observations_since_peak": 45,
-        "min_since_peak": 31.7,
+        "observations_since_peak": 46,
+        "min_since_peak": 30.7,
         "rule": "第一步已满足（待确认）：比例 < 10%；成立：之后任意一天比例 > 50%。只认纳指100 参考高点日（2026-10-06）之后出现的读数；若纳指100 收盘创新高，参考高点更新，本条状态清零。",
         "in_force": true,
         "in_force_note": "Lei 2026-11-22 确认启用",
         "anchor_source": "state/ndx_reference_peak.json（数据仓库存储状态，每次运行与 yfinance ^NDX 收盘核对）",
         "anchor_note": "锚点为存储的纳指100 参考高点，不再取自滚动窗口；当前参考高点仍是 2026-10-06，与 bear_clock.peak_close_date 一致。",
         "anchor_is_new_high_after_plan_peak": false,
-        "anchor_window_first_date": "2025-11-26",
-        "anchor_window_last_date": "2026-12-09",
+        "anchor_window_first_date": "2025-11-28",
+        "anchor_window_last_date": "2026-12-10",
         "anchor_window_rows": 260,
         "state_peak_date": "2026-10-06",
         "state_peak_close": 31224.47,
@@ -1029,6 +1150,8 @@
     "一手数据源：yfinance（价格）、FRED 官方 API（利差/美债）。单次请求失败后退避重试，共 3 次（间隔 2s 起、逐次加倍），仍失败则记 null + error，不用旧值或其他来源顶替。run_window.sh 另有外层重试窗口：每 10 分钟重跑一次直到悉尼 10:00，窗口内不完整的快照不会发布覆盖 latest.json；每次尝试都写 state/last_run.json。",
     "价格为未复权收盘价 (auto_adjust=False)，与盘面报价一致。",
     "可选项联邦基金期货缺失不影响其他字段：全部抓到",
+    "treasury = 美国财政部每日面值收益率曲线(Daily Treasury Par Yield Curve,Lei 2026-12-09 加入):y5/y10/y30 直接取自财政部自己的按月 XML,一手。as_of 是数据本身的日期;covers_snapshot_date 表示它是否已覆盖本快照日期。🔴 10 年期黄灯的取值顺序:covers_snapshot_date=true 用财政部的 y10,否则退回 FRED DGS10 —— **阈值和规则都没变**(两者是同一条序列,2026-12-01..07 的 5Y/10Y/30Y 与 FRED 逐位相同),变的只是取哪一份拷贝。黄灯条目里的 value_source / treasury_as_of / fred_as_of 写明本次用的是哪个。实测(2026-12-10):财政部在纽约 16:00 整发布当天曲线,而 FRED 要到次日,所以 08:10/09:00 跑快照时财政部有当天的、FRED 没有。财政部尚未发布时记 missing_optional: treasury_y10_not_published,**不阻止快照发布**(纯观察项,不是必需字段)。",
+    "ref.tnx = yfinance ^TNX,**纯参照**,不参与任何红黄灯或触发判定。单位是百分比(5.00 = 5.00%),不是旧时的 ×10;它是 CBOE 的当期券指数,与财政部的面值曲线构造不同,2026-12-01..08 实测差 -0.6 ~ +1.2 bp,且 12-02/12-03 返回相同收盘而财政部有 1bp 变动,疑似陈旧值。",
     "dgs5 / dgs30 = 5 年 / 30 年期美债收益率(FRED DGS5 / DGS30,Lei 2026-12-08 加入):给手工维护的 AI 融资链公司债记录算利差用。**纯观察项**,不进任何红黄灯;取不到只进 missing_optional,不会让整次运行算作不完整。与 dgs10 同格式、同为一手 FRED 序列,as_of 照数据本身写(通常晚 1-2 个交易日)。",
     "credit_ladder 为纯观察项（CCC→B→BB→HY→BBB→IG），不参与红黄灯判定；change_bp = (最新值 − 5 个观测值前) × 100，单位基点。",
     "global_indices = 海外指数(韩 KOSPI/KOSDAQ · 日经 225 · 恒生 · 恒生科技 · 上证 · 深证成指 · 科创 50 · 创业板指),Lei 2026-11-23 令加入。**纯观察项**:不参与任何红黄灯、批次或触发判定。🔴 is_proxy=true 的三条(恒生科技/科创50/创业板指)读的是 ETF,不是指数本身 —— yfinance 对这三个指数代码只返回 1 行(2026-11-23 实测),取不到。ETF 有跟踪误差、分红与溢价折价,**不许当成指数引用**,也不许与指数口径的条目并列比较。drawdown_pct 对的是 260 个交易日窗口内的最高收盘,不是历史最高;若 high_at_window_edge=true,真实高点可能早于窗口、跌幅被低估,该条不可直接引用。同一数组里还有两只科创板个股(国盾量子 688027.SS、寒武纪 688256.SS,Lei 2026-12-08 加入),用 kind=stock_intl 区分:同样是纯观察项,同样不参与任何判定,但取不到时只进 missing_optional,不让整次运行不完整。亚洲收盘早于美国,这些条目的 kind 记为 index_intl,不进 latest_us_trading_day_in_data 的取值,所以快照日期仍只由美股决定。",
@@ -1039,18 +1162,11 @@
     "finra_margin = 观察项 F：FINRA 融资余额（月度，单位百万美元）。一手来源只认 FINRA 官网 margin statistics 页面及该页链接的 xlsx，不用任何新闻站/YCharts/第三方聚合；两者都失败就写 null + error，绝不估值。FINRA 通常在次月第三周左右发布上月数据，所以 latest_month 会落后当前月 1-2 个月。本项 in_force=false，只记录，不参与任何红黄灯、批次或触发判断。net_credit_mn = 净信用余额 = free_credit_cash_mn + free_credit_margin_mn − debit_mn，负数表示净杠杆（Lei 2026-11-23 以此替换 debit_to_cash_ratio）。任一分项缺失即为 null，绝不补值 —— FINRA 的 free_credit_margin_mn 只从 2010-02 起有，所以 1997-01..2010-01 的净信用余额全部为 null。它的环比/同比给的是绝对变化（$mn）而不是百分比：有符号量在基数接近零或变号时百分比没有意义。此口径为脚本口径，待 Lei 确认。",
     "crwv = CoreWeave（Lei 2026-11-23 加入）。AI 融资链上最弱的一环，当参照物每天看。**纯观察项**：in_force=false，不进任何红黄灯、批次或触发。🔴 红灯第 4 条（CoreWeave 违约/破产/CDS 赔付）仍然只按 SEC 8-K、公司公告或 ISDA 裁定判断，与股价无关 —— 股价不是那一条的证据，也绝不接进去。from_high_pct 对的是【上市以来】最高收盘（listed_since 起算），不是 52 周窗口；ma200 在上市不足 200 个交易日时写 null 并在 ma200_note 说明；vs_ionq_20d_corr 只在两者共同交易日满 20 天时才给数，否则 null + note。全历史日线另存数据仓库 crwv_history.csv。",
     "labor = 失业金申领与失业率（Lei 2026-11-26 加入）：ICSA 初次申领、IC4WSA 四周均值、CCSA 持续申领（比 ICSA 晚一周）、UNRATE 失业率。**纯观察项**：in_force=false，永不触发买入，也不计入任何红灯或黄灯。四个 flags 同样只是记录；🔴 输入缺失时 flag 是 null 而不是 false —— 没有数据时不许声称「未触发」。sahm_style_gap_pp 是 Sahm 规则【形状】的读数（最近 3 个月均值 − 前 12 个月中 3 个月均值的最低值），不是官方衰退判定。value_1y_ago 取 52 个观测值前，并公布该观测日与相隔天数；序列有缺口（不在 357–371 天内）时置 null，不用错区间算同比。本块取数失败只进 missing_optional，不进 missing，也不会让整次运行失败。全历史另存数据仓库 labor_history.csv（自 2000-01-01；UNRATE 是月度，在周度日期上留空，不做前向填充）。",
+    "orcl = 甲骨文日线（Lei 2026-12-10 加入）：和 crwv 同一角色，AI 融资链的每日一手股价，**纯观察项**，不参与任何红黄灯、批次或触发。from_high_pct 对的是 max 区间内的历史最高收盘（不是窗口边缘），不另存日线到 raw（几十年的行数会把每份快照撑大，且没有既定用途）。",
     "脚本只读数据，不连接券商，不下单。"
   ],
   "raw": {
     "ionq_daily": [
-      {
-        "date": "2026-09-16",
-        "open": 36.98,
-        "high": 37.65,
-        "low": 36.06,
-        "close": 36.84,
-        "volume": 15823800
-      },
       {
         "date": "2026-09-17",
         "open": 38.32,
@@ -1521,7 +1637,15 @@
         "high": 33.09,
         "low": 30.59,
         "close": 32.17,
-        "volume": 31669358
+        "volume": 32098800
+      },
+      {
+        "date": "2026-12-10",
+        "open": 31.25,
+        "high": 32.76,
+        "low": 30.0,
+        "close": 30.02,
+        "volume": 25424889
       }
     ],
     "crwv_daily": [
@@ -4945,16 +5069,20 @@
         "date": "2026-12-09",
         "open": 44.65,
         "high": 47.8,
-        "low": 44.72,
+        "low": 44.58,
         "close": 46.94,
-        "volume": 45530425
+        "volume": 46233000
+      },
+      {
+        "date": "2026-12-10",
+        "open": 45.22,
+        "high": 47.28,
+        "low": 43.78,
+        "close": 43.93,
+        "volume": 42738172
       }
     ],
     "ndx_daily": [
-      {
-        "date": "2025-11-26",
-        "close": 25236.94
-      },
       {
         "date": "2025-11-28",
         "close": 25434.89
@@ -5990,13 +6118,13 @@
       {
         "date": "2026-12-09",
         "close": 26852.44
+      },
+      {
+        "date": "2026-12-10",
+        "close": 25980.12
       }
     ],
     "spx_daily": [
-      {
-        "date": "2025-11-26",
-        "close": 6812.61
-      },
       {
         "date": "2025-11-28",
         "close": 6849.09
@@ -7032,14 +7160,13 @@
       {
         "date": "2026-12-09",
         "close": 7258.07
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57
       }
     ],
     "vix_daily": [
-      {
-        "date": "2026-11-12",
-        "high": 19.34,
-        "close": 18.7
-      },
       {
         "date": "2026-11-13",
         "high": 20.92,
@@ -7134,14 +7261,15 @@
         "date": "2026-12-09",
         "high": 23.33,
         "close": 20.73
+      },
+      {
+        "date": "2026-12-10",
+        "high": 26.53,
+        "close": 26.23
       }
     ],
     "fred": {
       "BAMLH0A0HYM2": [
-        {
-          "date": "2026-10-28",
-          "value": 3.14
-        },
         {
           "date": "2026-10-29",
           "value": 3.26
@@ -7257,13 +7385,13 @@
         {
           "date": "2026-12-08",
           "value": 3.6
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.65
         }
       ],
       "BAMLH0A3HYC": [
-        {
-          "date": "2026-10-28",
-          "value": 13.07
-        },
         {
           "date": "2026-10-29",
           "value": 13.25
@@ -7379,13 +7507,13 @@
         {
           "date": "2026-12-08",
           "value": 13.59
+        },
+        {
+          "date": "2026-12-09",
+          "value": 13.69
         }
       ],
       "DGS10": [
-        {
-          "date": "2026-10-28",
-          "value": 5.05
-        },
         {
           "date": "2026-10-29",
           "value": 4.98
@@ -7493,13 +7621,13 @@
         {
           "date": "2026-12-08",
           "value": 5.01
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.92
         }
       ],
       "BAMLH0A2HYB": [
-        {
-          "date": "2026-10-28",
-          "value": 3.18
-        },
         {
           "date": "2026-10-29",
           "value": 3.32
@@ -7615,13 +7743,13 @@
         {
           "date": "2026-12-08",
           "value": 3.97
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.04
         }
       ],
       "BAMLH0A1HYBB": [
-        {
-          "date": "2026-10-28",
-          "value": 1.84
-        },
         {
           "date": "2026-10-29",
           "value": 1.94
@@ -7737,13 +7865,13 @@
         {
           "date": "2026-12-08",
           "value": 2.14
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.17
         }
       ],
       "BAMLC0A4CBBB": [
-        {
-          "date": "2026-10-28",
-          "value": 1.07
-        },
         {
           "date": "2026-10-29",
           "value": 1.1
@@ -7859,13 +7987,13 @@
         {
           "date": "2026-12-08",
           "value": 1.2
+        },
+        {
+          "date": "2026-12-09",
+          "value": 1.2
         }
       ],
       "BAMLC0A0CM": [
-        {
-          "date": "2026-10-28",
-          "value": 0.86
-        },
         {
           "date": "2026-10-29",
           "value": 0.89
@@ -7981,13 +8109,13 @@
         {
           "date": "2026-12-08",
           "value": 0.95
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0.95
         }
       ],
       "DGS5": [
-        {
-          "date": "2026-10-28",
-          "value": 4.85
-        },
         {
           "date": "2026-10-29",
           "value": 4.78
@@ -8095,13 +8223,13 @@
         {
           "date": "2026-12-08",
           "value": 4.85
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.78
         }
       ],
       "DGS30": [
-        {
-          "date": "2026-10-28",
-          "value": 5.37
-        },
         {
           "date": "2026-10-29",
           "value": 5.32
@@ -8209,15 +8337,15 @@
         {
           "date": "2026-12-08",
           "value": 5.38
+        },
+        {
+          "date": "2026-12-09",
+          "value": 5.31
         }
       ]
     },
     "labor": {
       "ICSA": [
-        {
-          "date": "2025-10-11",
-          "value": 222000.0
-        },
         {
           "date": "2025-10-18",
           "value": 231000.0
@@ -8453,13 +8581,13 @@
         {
           "date": "2026-11-28",
           "value": 181000.0
+        },
+        {
+          "date": "2026-12-05",
+          "value": 193000.0
         }
       ],
       "IC4WSA": [
-        {
-          "date": "2025-10-11",
-          "value": 224750.0
-        },
         {
           "date": "2025-10-18",
           "value": 227750.0
@@ -8695,13 +8823,13 @@
         {
           "date": "2026-11-28",
           "value": 194000.0
+        },
+        {
+          "date": "2026-12-05",
+          "value": 191750.0
         }
       ],
       "CCSA": [
-        {
-          "date": "2025-10-04",
-          "value": 1928000.0
-        },
         {
           "date": "2025-10-11",
           "value": 1947000.0
@@ -8936,7 +9064,11 @@
         },
         {
           "date": "2026-11-21",
-          "value": 1730000.0
+          "value": 1712000.0
+        },
+        {
+          "date": "2026-11-28",
+          "value": 1661000.0
         }
       ],
       "UNRATE": [
@@ -11330,6 +11462,12 @@
         "debit_mn": 1448360,
         "free_credit_cash_mn": 210290,
         "free_credit_margin_mn": 212890.0
+      },
+      {
+        "month": "2026-11",
+        "debit_mn": 1360714,
+        "free_credit_cash_mn": 214410,
+        "free_credit_margin_mn": 212700.0
       }
     ]
   }
