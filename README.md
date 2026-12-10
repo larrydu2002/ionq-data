@@ -120,6 +120,49 @@ series stays visible beside Treasury's rather than being replaced.
 returned identical closes while Treasury moved 1 bp. It takes part in no light
 and no trigger.
 
+## A-shares — `ashare_history.csv` and the derived `ashare` block
+
+From the snapshots of 2026-12-10 onwards. Four codes, all from yfinance:
+`688027` (国盾量子), `688256` (寒武纪), `000688` (科创50), `399006` (创业板指).
+
+**Prices live in `ashare_history.csv`** — `date` plus one close per code — and
+nowhere else. The two stocks were backfilled from 2026-11-20; the two **index**
+codes start accumulating from 2026-12-10, because yfinance returns a single row
+for `000688.SS` and `399006.SZ` (measured on both a laptop and a GitHub runner),
+so there is no history to backfill and no previous close to read.
+
+**The `ashare` block stores no prices.** It carries only what is derived:
+
+- `index_pct_change` for 000688 and 399006, computed against **our own previous
+  row** in `ashare_history.csv`. Null on the first day, by construction.
+- `ratios.gd_over_hwj` (688027 ÷ 688256, A-share closes) and
+  `ratios.ionq_over_nvda` (US closes), each with `consecutive_up_days`: how many
+  rows in a row the ratio rose, counting back from the latest. A gap in either
+  input makes it **null** — never skipped, never filled in. Each market counts
+  its own trading days; the two are not aligned to each other.
+- `ratios.both_up_3d`: both counts ≥ 3. Null if either count is null.
+- `decoupling_flag`: `gd_up` (国盾 up), `star50_down` (科创50 down),
+  `ionq_beats_ndx` (IonQ's % change above the Nasdaq-100's), and `all_true`,
+  which is **null if any input is missing**. `ref_cyb_down` (创业板指) is kept
+  for reference and deliberately does **not** feed `all_true`.
+
+Failures are observation-only: they land in `missing_optional`
+(`ashare_<code>_failed`, `ashare_history_not_written`) and never make a snapshot
+incomplete or hold up publication.
+
+**Why not AKShare / Eastmoney**, which would also give turnover and turnover
+rate: measured 2026-12-09, from a GitHub runner the first Eastmoney call
+succeeded and the second, eight seconds later, was rate-limited
+(`Push2RateLimitError`), and the index endpoint refused from both a residential
+and a datacentre IP. Separately, Eastmoney's own terms (法律声明 §10) forbid
+redistributing its 行情信息, and these snapshots are published here. So turnover
+and turnover rate are not collected at all.
+
+`global_indices` keeps its existing entries unchanged, including the 创业板指
+**ETF proxy** (159915.SZ); `000688.SS` was added there as a real index
+(`spot_only: true`, so its window statistics are null). For A-share index
+levels, read `ashare_history.csv` and the `ashare` block, not the ETF proxy.
+
 ## Stored state
 
 - `state/ndx_reference_peak.json` — the Nasdaq-100 **reference closing high**
