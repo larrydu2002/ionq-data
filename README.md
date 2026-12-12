@@ -41,7 +41,8 @@ incomplete snapshot while the window is still open. See
 
 - `credit_history.csv` — daily, `date` + `BAMLH0A3HYC, BAMLH0A2HYB, BAMLH0A1HYBB,
   BAMLH0A0HYM2, BAMLC0A4CBBB, BAMLC0A0CM, DGS10` (CCC → B → BB → HY total → BBB
-  → IG, then the 10-year yield).
+  → IG, then the 10-year yield), then `BAMLH0A0HYM2EY, BAMLC0A0CMEY` — see
+  *Effective yields* below.
 - `credit_history_longrun.csv` — `date` + `BAA10Y, AAA10Y`.
 - `credit_episodes.json` — per-episode peak / value at window start / max
   5-observation widening / trading days to peak, plus `current` with each
@@ -64,6 +65,45 @@ into an ICE column.
 Because FRED's ICE window rolls forward (~1 trading day lost per day), each run
 merges fresh observations with what is already committed here, so first-hand
 rows once captured are retained. Fresh FRED values win on overlapping dates.
+
+### Effective yields — `BAMLH0A0HYM2EY`, `BAMLC0A0CMEY`
+
+Added 2026-12-12. Two further columns in `credit_history.csv`: the ICE BofA US
+High Yield and US Corporate index **effective yields**, in percent, and one
+field each in the daily snapshot (`hy_eff_yield`, `ig_eff_yield`, carrying
+`value` / `as_of` / `source` / `grade` like every other field).
+
+**They are not spreads.** An effective yield is an absolute level and contains
+the risk-free rate; an OAS is the option-adjusted spread over Treasuries. So a
+yield is never compared with, ranked against, or used to fill a gap in an OAS
+column — the same rule that keeps Moody's `BAA10Y` out of the ICE columns. They
+are recorded only: no red light, no yellow light, no batch trigger and no part
+of the publish decision reads them.
+
+FRED serves them on the same rolling ~3-year window as the OAS series (earliest
+`2023-12-12`, measured 2026-12-12), and the same merge rule applies. Dates older
+than that window — including the pre-2023 rows seeded from Lei's manual FRED
+downloads, and every `DGS10`-only row back to 1962 — carry **empty** effective-
+yield cells. Empty means FRED does not serve it; it is never back-filled.
+
+`credit_episodes.json` carries their latest reading under `current`. The
+per-episode statistics (peak, value at window start, max 5-observation
+widening) stay spread-only: that vocabulary describes widening, so it is not
+applied to a yield level.
+
+### `current.BAMLH0A0HYM2` — this round's peak and how much has been retraced
+
+Added 2026-12-12, for reading a rebound. Two derived values, HY OAS only:
+
+- `peak_since_2026_10_06` — the highest value and its date from 2026-10-06
+  (inclusive), with the 10/6 value itself and the widening from it in points.
+- `retracement_from_peak.ratio` — `(peak − latest) ÷ (peak − value on 10/6)`.
+  `0` when the latest value *is* the peak (nothing given back). `null` with a
+  reason when nothing since 10/6 ever exceeded the 10/6 value, so the
+  denominator would be zero or negative — it is never divided by zero.
+  `exceeded_prior_peak` records separately whether the latest value has matched
+  or passed that peak, because a rebound needs both readings: how much came
+  back, and whether a new high was set.
 
 ## 10-year Treasury — the `treasury` block and the 10Y yellow light
 
