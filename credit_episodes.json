@@ -711,33 +711,33 @@
       "grade": "一手"
     },
     "DGS10": {
-      "value": 4.98,
-      "as_of": "2026-12-18",
-      "change_5obs_bp": 10.0,
-      "percentile_vs_trailing_1y": 81.3,
-      "ties_at_current": 8,
+      "value": 5.02,
+      "as_of": "2026-12-21",
+      "change_5obs_bp": 16.0,
+      "percentile_vs_trailing_1y": 91.3,
+      "ties_at_current": 4,
       "trailing_observations": 252,
       "percentile_method": "mid-rank: (#below + #equal/2) / n",
       "source": "FRED DGS10",
       "grade": "一手"
     },
     "BAA10Y": {
-      "value": 1.57,
-      "as_of": "2026-12-18",
-      "change_5obs_bp": -3.0,
-      "percentile_vs_trailing_1y": 27.4,
-      "ties_at_current": 24,
+      "value": 1.56,
+      "as_of": "2026-12-21",
+      "change_5obs_bp": -6.0,
+      "percentile_vs_trailing_1y": 9.7,
+      "ties_at_current": 11,
       "trailing_observations": 252,
       "percentile_method": "mid-rank: (#below + #equal/2) / n",
       "source": "FRED BAA10Y",
       "grade": "一手"
     },
     "AAA10Y": {
-      "value": 1.09,
-      "as_of": "2026-12-18",
-      "change_5obs_bp": -3.0,
-      "percentile_vs_trailing_1y": 25.2,
-      "ties_at_current": 21,
+      "value": 1.07,
+      "as_of": "2026-12-21",
+      "change_5obs_bp": -5.0,
+      "percentile_vs_trailing_1y": 14.1,
+      "ties_at_current": 15,
       "trailing_observations": 252,
       "percentile_method": "mid-rank: (#below + #equal/2) / n",
       "source": "FRED AAA10Y",
@@ -801,7 +801,7 @@
           "2023-12-22"
         ],
         "source": "FRED 网页手工下载（Lei 2026-11-18）",
-        "file": "/home/du_lei/projects/invest/BAMLH0A3HYC.csv",
+        "file": "/home/runner/work/ionq-pipeline/ionq-pipeline/seed/BAMLH0A3HYC.csv",
         "note": "FRED API 的滚动窗口已不再返回这些日期；与 API 重叠的日期一律以 API 为准，手工文件不覆盖。"
       }
     },
@@ -851,7 +851,7 @@
           "2023-12-22"
         ],
         "source": "FRED 网页手工下载（Lei 2026-11-18）",
-        "file": "/home/du_lei/projects/invest/BAMLH0A0HYM2.csv",
+        "file": "/home/runner/work/ionq-pipeline/ionq-pipeline/seed/BAMLH0A0HYM2.csv",
         "note": "FRED API 的滚动窗口已不再返回这些日期；与 API 重叠的日期一律以 API 为准，手工文件不覆盖。"
       }
     },
@@ -869,20 +869,20 @@
     },
     "DGS10": {
       "earliest": "1962-01-02",
-      "latest": "2026-12-18",
-      "observations": 16226,
+      "latest": "2026-12-21",
+      "observations": 16227,
       "source": "FRED (full history the API allows)"
     },
     "BAA10Y": {
       "earliest": "1986-01-02",
-      "latest": "2026-12-18",
-      "observations": 10241,
+      "latest": "2026-12-21",
+      "observations": 10242,
       "source": "FRED (full history the API allows)"
     },
     "AAA10Y": {
       "earliest": "1983-01-03",
-      "latest": "2026-12-18",
-      "observations": 10988,
+      "latest": "2026-12-21",
+      "observations": 10989,
       "source": "FRED (full history the API allows)"
     },
     "BAMLH0A0HYM2EY": {
@@ -911,5 +911,5 @@
     "current.BAMLH0A0HYM2.retracement_from_peak.ratio = （峰值 − 最新值）÷（峰值 − 起点值）。最新值即峰值时为 0；2026-10-06 之后从未高于当日值时（分母 ≤ 0）记 null 并给原因，不除以零。exceeded_prior_peak 单独记最新值是否已追平或超过该峰值。",
     "credit_history.csv 中早于 FRED API 当前窗口的日期来自 FRED 网页手工下载（Lei 2026-11-18），见 coverage.*.seeded_rows；与 API 重叠的日期一律以 API 为准。"
   ],
-  "generated_at": "2026-12-23T08:15:51+11:00"
+  "generated_at": "2026-12-23T01:18:47+00:00"
 }
