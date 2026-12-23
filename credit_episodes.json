@@ -623,11 +623,11 @@
   },
   "current": {
     "BAMLH0A3HYC": {
-      "value": 13.42,
-      "as_of": "2026-12-21",
-      "change_5obs_bp": -32.0,
-      "percentile_vs_trailing_1y": 4.2,
-      "ties_at_current": 1,
+      "value": 13.41,
+      "as_of": "2026-12-22",
+      "change_5obs_bp": -29.0,
+      "percentile_vs_trailing_1y": 5.4,
+      "ties_at_current": 3,
       "trailing_observations": 252,
       "percentile_method": "mid-rank: (#below + #equal/2) / n",
       "source": "FRED BAMLH0A3HYC",
@@ -635,9 +635,9 @@
     },
     "BAMLH0A2HYB": {
       "value": 3.99,
-      "as_of": "2026-12-21",
-      "change_5obs_bp": -29.0,
-      "percentile_vs_trailing_1y": 2.6,
+      "as_of": "2026-12-22",
+      "change_5obs_bp": -38.0,
+      "percentile_vs_trailing_1y": 0.6,
       "ties_at_current": 1,
       "trailing_observations": 252,
       "percentile_method": "mid-rank: (#below + #equal/2) / n",
@@ -645,22 +645,22 @@
       "grade": "一手"
     },
     "BAMLH0A1HYBB": {
-      "value": 2.1,
-      "as_of": "2026-12-21",
-      "change_5obs_bp": -26.0,
-      "percentile_vs_trailing_1y": 1.0,
-      "ties_at_current": 1,
+      "value": 2.11,
+      "as_of": "2026-12-22",
+      "change_5obs_bp": -30.0,
+      "percentile_vs_trailing_1y": 0.8,
+      "ties_at_current": 2,
       "trailing_observations": 252,
       "percentile_method": "mid-rank: (#below + #equal/2) / n",
       "source": "FRED BAMLH0A1HYBB",
       "grade": "一手"
     },
     "BAMLH0A0HYM2": {
-      "value": 3.57,
-      "as_of": "2026-12-21",
-      "change_5obs_bp": -28.0,
-      "percentile_vs_trailing_1y": 2.2,
-      "ties_at_current": 3,
+      "value": 3.58,
+      "as_of": "2026-12-22",
+      "change_5obs_bp": -33.0,
+      "percentile_vs_trailing_1y": 0.6,
+      "ties_at_current": 1,
       "trailing_observations": 252,
       "percentile_method": "mid-rank: (#below + #equal/2) / n",
       "source": "FRED BAMLH0A0HYM2",
@@ -669,7 +669,7 @@
         "value": 3.91,
         "date": "2026-12-15",
         "since": "2026-10-06",
-        "observations_since_start": 55,
+        "observations_since_start": 56,
         "value_at_start": 3.03,
         "start_obs_date": "2026-10-06",
         "widening_from_start_pp": 0.88
@@ -679,32 +679,32 @@
         "peak_date": "2026-12-15",
         "value_at_start": 3.03,
         "start_obs_date": "2026-10-06",
-        "latest_value": 3.57,
-        "latest_date": "2026-12-21",
+        "latest_value": 3.58,
+        "latest_date": "2026-12-22",
         "denominator_pp": 0.88,
         "formula": "(峰值 − 最新值) ÷ (峰值 − 起点值)",
-        "ratio": 0.3864,
+        "ratio": 0.375,
         "reason": null,
         "exceeded_prior_peak": false
       }
     },
     "BAMLC0A4CBBB": {
-      "value": 1.21,
-      "as_of": "2026-12-21",
-      "change_5obs_bp": -5.0,
-      "percentile_vs_trailing_1y": 3.6,
-      "ties_at_current": 10,
+      "value": 1.22,
+      "as_of": "2026-12-22",
+      "change_5obs_bp": -6.0,
+      "percentile_vs_trailing_1y": 1.4,
+      "ties_at_current": 3,
       "trailing_observations": 252,
       "percentile_method": "mid-rank: (#below + #equal/2) / n",
       "source": "FRED BAMLC0A4CBBB",
       "grade": "一手"
     },
     "BAMLC0A0CM": {
-      "value": 0.96,
-      "as_of": "2026-12-21",
-      "change_5obs_bp": -5.0,
-      "percentile_vs_trailing_1y": 2.4,
-      "ties_at_current": 6,
+      "value": 0.97,
+      "as_of": "2026-12-22",
+      "change_5obs_bp": -6.0,
+      "percentile_vs_trailing_1y": 1.0,
+      "ties_at_current": 3,
       "trailing_observations": 252,
       "percentile_method": "mid-rank: (#below + #equal/2) / n",
       "source": "FRED BAMLC0A0CM",
@@ -745,9 +745,9 @@
     },
     "BAMLH0A0HYM2EY": {
       "value": 8.41,
-      "as_of": "2026-12-21",
-      "change_5obs_bp": -13.0,
-      "percentile_vs_trailing_1y": 10.1,
+      "as_of": "2026-12-22",
+      "change_5obs_bp": -16.0,
+      "percentile_vs_trailing_1y": 6.9,
       "ties_at_current": 3,
       "trailing_observations": 252,
       "percentile_method": "mid-rank: (#below + #equal/2) / n",
@@ -756,10 +756,10 @@
     },
     "BAMLC0A0CMEY": {
       "value": 5.97,
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "change_5obs_bp": 11.0,
-      "percentile_vs_trailing_1y": 83.9,
-      "ties_at_current": 5,
+      "percentile_vs_trailing_1y": 83.7,
+      "ties_at_current": 6,
       "trailing_observations": 252,
       "percentile_method": "mid-rank: (#below + #equal/2) / n",
       "source": "FRED BAMLC0A0CMEY",
@@ -769,8 +769,8 @@
   "coverage": {
     "BAMLH0A3HYC": {
       "earliest": "2023-11-20",
-      "latest": "2026-12-21",
-      "observations": 809,
+      "latest": "2026-12-22",
+      "observations": 810,
       "source": "FRED (full history the API allows)",
       "seeded_rows": {
         "dates": [
@@ -801,26 +801,26 @@
           "2023-12-22"
         ],
         "source": "FRED 网页手工下载（Lei 2026-11-18）",
-        "file": "/home/runner/work/ionq-pipeline/ionq-pipeline/seed/BAMLH0A3HYC.csv",
+        "file": "/home/du_lei/projects/invest/BAMLH0A3HYC.csv",
         "note": "FRED API 的滚动窗口已不再返回这些日期；与 API 重叠的日期一律以 API 为准，手工文件不覆盖。"
       }
     },
     "BAMLH0A2HYB": {
       "earliest": "2023-12-26",
-      "latest": "2026-12-21",
-      "observations": 784,
+      "latest": "2026-12-22",
+      "observations": 785,
       "source": "FRED (full history the API allows)"
     },
     "BAMLH0A1HYBB": {
       "earliest": "2023-12-26",
-      "latest": "2026-12-21",
-      "observations": 784,
+      "latest": "2026-12-22",
+      "observations": 785,
       "source": "FRED (full history the API allows)"
     },
     "BAMLH0A0HYM2": {
       "earliest": "2023-11-20",
-      "latest": "2026-12-21",
-      "observations": 809,
+      "latest": "2026-12-22",
+      "observations": 810,
       "source": "FRED (full history the API allows)",
       "seeded_rows": {
         "dates": [
@@ -851,20 +851,20 @@
           "2023-12-22"
         ],
         "source": "FRED 网页手工下载（Lei 2026-11-18）",
-        "file": "/home/runner/work/ionq-pipeline/ionq-pipeline/seed/BAMLH0A0HYM2.csv",
+        "file": "/home/du_lei/projects/invest/BAMLH0A0HYM2.csv",
         "note": "FRED API 的滚动窗口已不再返回这些日期；与 API 重叠的日期一律以 API 为准，手工文件不覆盖。"
       }
     },
     "BAMLC0A4CBBB": {
       "earliest": "2023-12-26",
-      "latest": "2026-12-21",
-      "observations": 784,
+      "latest": "2026-12-22",
+      "observations": 785,
       "source": "FRED (full history the API allows)"
     },
     "BAMLC0A0CM": {
       "earliest": "2023-12-26",
-      "latest": "2026-12-21",
-      "observations": 783,
+      "latest": "2026-12-22",
+      "observations": 784,
       "source": "FRED (full history the API allows)"
     },
     "DGS10": {
@@ -887,14 +887,14 @@
     },
     "BAMLH0A0HYM2EY": {
       "earliest": "2023-12-26",
-      "latest": "2026-12-21",
-      "observations": 784,
+      "latest": "2026-12-22",
+      "observations": 785,
       "source": "FRED (full history the API allows)"
     },
     "BAMLC0A0CMEY": {
       "earliest": "2023-12-26",
-      "latest": "2026-12-21",
-      "observations": 783,
+      "latest": "2026-12-22",
+      "observations": 784,
       "source": "FRED (full history the API allows)"
     }
   },
@@ -911,5 +911,5 @@
     "current.BAMLH0A0HYM2.retracement_from_peak.ratio = （峰值 − 最新值）÷（峰值 − 起点值）。最新值即峰值时为 0；2026-10-06 之后从未高于当日值时（分母 ≤ 0）记 null 并给原因，不除以零。exceeded_prior_peak 单独记最新值是否已追平或超过该峰值。",
     "credit_history.csv 中早于 FRED API 当前窗口的日期来自 FRED 网页手工下载（Lei 2026-11-18），见 coverage.*.seeded_rows；与 API 重叠的日期一律以 API 为准。"
   ],
-  "generated_at": "2026-12-23T01:18:47+00:00"
+  "generated_at": "2026-12-24T08:15:53+11:00"
 }
