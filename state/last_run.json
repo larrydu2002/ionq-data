@@ -1,8 +1,8 @@
 {
-  "ran_at": "2026-12-25T01:16:42+00:00",
+  "ran_at": "2026-12-26T01:06:19+00:00",
   "attempt": 1,
   "next_attempt": null,
-  "window_ends": "2026-12-25T01:56:00+00:00",
+  "window_ends": "2026-12-26T01:46:00+00:00",
   "window_ended": false,
   "complete": true,
   "stages": {
@@ -25,12 +25,12 @@
       "detail": ""
     }
   },
-  "snapshot_date": "2026-12-23",
+  "snapshot_date": "2026-12-24",
   "published": true,
   "skipped": null,
   "missing_count": 0,
   "worker_exit": 0,
-  "log": "window_2026-12-25.log",
+  "log": "window_2026-12-26.log",
   "script": "run_window.sh",
   "runner": "cloud"
 }
