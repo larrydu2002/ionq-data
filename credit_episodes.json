@@ -911,5 +911,5 @@
     "current.BAMLH0A0HYM2.retracement_from_peak.ratio = （峰值 − 最新值）÷（峰值 − 起点值）。最新值即峰值时为 0；2026-10-06 之后从未高于当日值时（分母 ≤ 0）记 null 并给原因，不除以零。exceeded_prior_peak 单独记最新值是否已追平或超过该峰值。",
     "credit_history.csv 中早于 FRED API 当前窗口的日期来自 FRED 网页手工下载（Lei 2026-11-18），见 coverage.*.seeded_rows；与 API 重叠的日期一律以 API 为准。"
   ],
-  "generated_at": "2026-12-25T01:17:09+00:00"
+  "generated_at": "2026-12-26T01:06:48+00:00"
 }
