@@ -1,8 +1,8 @@
 {
-  "ran_at": "2027-01-01T08:16:46+11:00",
+  "ran_at": "2027-01-02T08:16:24+11:00",
   "attempt": 1,
   "next_attempt": null,
-  "window_ends": "2027-01-01T10:00:00+11:00",
+  "window_ends": "2027-01-02T10:00:00+11:00",
   "window_ended": false,
   "complete": true,
   "stages": {
@@ -26,11 +26,11 @@
     }
   },
   "snapshot_date": "2026-12-31",
-  "published": true,
-  "skipped": null,
+  "published": false,
+  "skipped": "already published by the other host",
   "missing_count": 0,
   "worker_exit": 0,
-  "log": "window_2027-01-01.log",
+  "log": "window_2027-01-02.log",
   "script": "run_window.sh",
   "runner": "local",
   "code_commit": "ae7a67f",
